@@ -1,0 +1,30 @@
+body{
+    background-color: darkcyan;
+}
+.h1ik{
+    margin-left: 500px;
+    background-color: purple;
+    width: 330px;
+    text-align: center;
+     border-radius:10px ;
+}
+.fazliddin{
+    background-color: black;
+    border: 5px solid red;
+    padding-left: 380px;
+    width: 1000px;
+    margin-right: 400px;
+    
+}
+.mirfayoz{
+    color: white;
+    background-color: lawngreen;
+    width: 650px;
+}
+.dilnavoz{
+    color: white;
+    background-color: lawngreen;
+   width: 650px;
+}
+    
+
